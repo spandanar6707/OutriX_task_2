@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FlowTrack | Sign in to your workspace</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background blobs -->
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+
+  <div class="auth-wrapper">
+    <!-- LEFT PANEL (brand info) -->
+    <aside class="auth-info">
+      <div>
+        <div class="brand">
+          <div class="brand-badge">FT</div>
+          <span>FlowTrack</span>
+        </div>
+
+        <div class="auth-info-main">
+          <div class="highlight-tagline">
+            <span class="pill-dot"></span>
+            <span>Plan. Track. Ship. Together.</span>
+          </div>
+
+          <h1>Sign in to your<br />FlowTrack workspace</h1>
+          <p>
+            FlowTrack helps teams manage projects, sprints and tasks in one clean workspace.
+            Login to see your projects, active tasks and recent activity.
+          </p>
+
+          <ul class="feature-list">
+            <li>Unified view of projects & tasks.</li>
+            <li>Real-time progress tracking.</li>
+            <li>Clean, distraction-free dashboard.</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="auth-footer">
+        Demo build • Frontend only • Auth stored locally in your browser using localStorage.
+      </p>
+    </aside>
+
+    <!-- RIGHT PANEL (forms) -->
+    <section class="auth-forms">
+      <div class="toggle-row">
+        <h2 id="formTitle">Create your FlowTrack account</h2>
+        <div class="mode-toggle">
+          <button class="mode-btn active" id="signupMode">Signup</button>
+          <button class="mode-btn" id="loginMode">Login</button>
+        </div>
+      </div>
+
+      <!-- SIGNUP FORM -->
+      <form id="signupForm" class="active">
+        <div class="field-group">
+          <label for="signupName">Full Name</label>
+          <div class="input-wrap">
+            <span class="input-icon">👤</span>
+            <input type="text" id="signupName" placeholder="e.g. Spandana R" />
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="signupEmail">Work Email</label>
+          <div class="input-wrap">
+            <span class="input-icon">📧</span>
+            <input type="email" id="signupEmail" placeholder="you@company.com" />
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="signupPassword">Password</label>
+          <div class="input-wrap">
+            <span class="input-icon">🔒</span>
+            <input type="password" id="signupPassword" placeholder="Min 8 characters" />
+            <span class="eye-icon" data-target="signupPassword">👁️</span>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="signupConfirmPassword">Confirm Password</label>
+          <div class="input-wrap">
+            <span class="input-icon">✅</span>
+            <input type="password" id="signupConfirmPassword" placeholder="Re-enter password" />
+            <span class="eye-icon" data-target="signupConfirmPassword">👁️</span>
+          </div>
+        </div>
+
+        <button type="submit" class="primary-btn">Create workspace</button>
+        <div id="signupMsg" class="msg"></div>
+
+        <p class="small-note">
+          Already using FlowTrack?
+          <span class="link-text" id="toLoginFromSignup">Sign in</span>
+        </p>
+      </form>
+
+      <!-- LOGIN FORM -->
+      <form id="loginForm">
+        <div class="field-group">
+          <label for="loginEmail">Work Email</label>
+          <div class="input-wrap">
+            <span class="input-icon">📧</span>
+            <input type="email" id="loginEmail" placeholder="you@company.com" />
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="loginPassword">Password</label>
+          <div class="input-wrap">
+            <span class="input-icon">🔑</span>
+            <input type="password" id="loginPassword" placeholder="Enter your password" />
+            <span class="eye-icon" data-target="loginPassword">👁️</span>
+          </div>
+        </div>
+
+        <button type="submit" class="primary-btn">Continue to dashboard</button>
+        <div id="loginMsg" class="msg"></div>
+
+        <p class="small-note">
+          New to FlowTrack?
+          <span class="link-text" id="toSignupFromLogin">Create an account</span>
+        </p>
+      </form>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
